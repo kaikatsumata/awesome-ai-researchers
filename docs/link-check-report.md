@@ -1,11 +1,11 @@
 # Link Check Report
 
-- チェック日(UTC): 2026-11-01T04:45:34+00:00
+- チェック日(UTC): 2026-12-01T14:41:33+00:00
 - 研究者数: 1029
 - 総URL数: 2704
-- 自動チェック成功数: 856
-- 壊れている可能性が高いリンク数 (HTTP 404/410・DNS解決失敗): 62
-- 要手動確認/スキップ数 (403/429/5xx・タイムアウト・SSL・接続リセット・Google Scholar等): 1786
+- 自動チェック成功数: 1700
+- 壊れている可能性が高いリンク数 (HTTP 404/410・DNS解決失敗): 66
+- 要手動確認/スキップ数 (403/429/5xx・タイムアウト・SSL・接続リセット・Google Scholar等): 938
 
 > 注: 403/429/タイムアウト/SSL/接続リセットは、サイト側のbot対策・一時的な障害・チェッカー環境(証明書/レート制限)に起因することが多く、リンク切れとは限りません。**恒久的に壊れていると判断できる 404/410 と DNS解決失敗のみ**を「壊れている可能性が高い」に分類しています。
 
@@ -22,6 +22,7 @@
 | Corinna Cortes | homepage | <https://research.google/people/corinnacortes/> | HTTP 404 |
 | Deborah McGuinness | homepage | <https://www.cs.rpi.edu/~mcguinness/> | HTTP 404 |
 | Dmitry Krotov | homepage | <https://mitibmwatsonailab.mit.edu/people/dmitry-krotov/> | HTTP 404 |
+| Douglas Eck | homepage | <https://research.google/people/author39086/> | HTTP 404 |
 | Edward Feigenbaum | homepage | <https://profiles.stanford.edu/edward-feigenbaum> | HTTP 404 |
 | Emilia Gómez | homepage | <https://www.upf.edu/web/emilia-gomez> | HTTP 404 |
 | Emre Neftci | homepage | <https://www.neftci.net/> | DNS解決失敗: [Errno -2] Name or service not known |
@@ -31,6 +32,7 @@
 | Hans-Georg Beyer | homepage | <https://homepages.fhv.at/hgb/> | DNS解決失敗: [Errno -2] Name or service not known |
 | Hanspeter Pfister | homepage | <https://vcg.seas.harvard.edu/people/hanspeter-pfister> | HTTP 404 |
 | Hongyang Li | homepage | <https://datascience.hku.hk/people/hongyang-li/> | HTTP 404 |
+| Huajun Chen | homepage | <https://person.zju.edu.cn/en/huajunchen> | HTTP 404 |
 | Ilias Diakonikolas | homepage | <https://homepages.cs.wisc.edu/~ilias/> | DNS解決失敗: [Errno -2] Name or service not known |
 | Jaap Kamps | homepage | <https://kamps.science.uva.nl/> | DNS解決失敗: [Errno -2] Name or service not known |
 | Jeff Dean | homepage | <https://research.google/people/jeff/> | HTTP 404 |
@@ -47,6 +49,7 @@
 | Marco Tulio Ribeiro | homepage | <https://marcotcr.github.io/> | HTTP 404 |
 | Markus Zanker | homepage | <https://www.unibz.it/en/faculties/engineering/academic-staff/person/41080-markus-zanker> | HTTP 404 |
 | Martha Palmer | homepage | <https://www.colorado.edu/faculty/martha-palmer/> | HTTP 404 |
+| Maurizio Lenzerini | homepage | <http://www.diag.uniroma1.it/~lenzerin/> | HTTP 404 |
 | Max Welling | homepage | <https://staff.fnwi.uva.nl/m.welling/> | HTTP 404 |
 | Michael Bowling | homepage | <http://webdocs.cs.ualberta.ca/~bowling/> | HTTP 410 |
 | Michael Gelfond | homepage | <https://www.depts.ttu.edu/cs/faculty/mgelfond/> | HTTP 404 |
@@ -60,10 +63,11 @@
 | Quoc V. Le | homepage | <https://research.google/people/quocle/> | HTTP 404 |
 | Ran Raz | homepage | <https://www.cs.princeton.edu/~ranr/> | HTTP 404 |
 | Robert Schapire | homepage | <https://www.cs.princeton.edu/~schapire/> | HTTP 404 |
+| Ronald Fagin | homepage | <https://researcher.watson.ibm.com/researcher/view.php?person=us-fagin> | HTTP 404 |
 | Rui Yan | homepage | <https://gsai.ruc.edu.cn/addons/teacher/index/info.html?user_id=15> | DNS解決失敗: [Errno -2] Name or service not known |
-| Rémi Munos | homepage | <https://researchers.lille.inria.fr/~munos/> | HTTP 404 |
 | Shimon Whiteson | homepage | <https://whirl.cs.ox.ac.uk/member/shimon-whiteson/> | HTTP 404 |
 | Shun-ichi Amari | homepage | <https://www.brain.riken.jp/en/faculty/details/49> | DNS解決失敗: [Errno -2] Name or service not known |
+| Sihem Amer-Yahia | homepage | <https://lig-membres.imag.fr/amer-yahia/> | HTTP 404 |
 | Stephan Günnemann | homepage | <https://www.cs.cit.tum.de/daml/team/stephan-guennemann/> | HTTP 404 |
 | Sungroh Yoon | homepage | <https://datamining.snu.ac.kr/> | DNS解決失敗: [Errno -2] Name or service not known |
 | Takeo Kanade | homepage | <https://www.ri.cmu.edu/personal_page/takeo-kanade/> | HTTP 404 |
@@ -80,9 +84,8 @@
 
 | 理由 | 件数 |
 |:--|--:|
-| 接続不可/SSL証明書 (一時的・チェッカー環境の可能性) | 757 |
 | Google Scholar (bot対策が強いため自動判定対象外) | 753 |
-| その他の接続エラー | 201 |
-| http-error | 73 |
+| 接続不可/SSL証明書 (一時的・チェッカー環境の可能性) | 133 |
+| http-error | 50 |
 | タイムアウト (一時的・低速サーバの可能性) | 2 |
 
